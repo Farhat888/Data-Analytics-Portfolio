@@ -13,7 +13,7 @@ The project focuses on inspecting and cleaning the **NYC Airbnb Open Data 2019**
 ## Project Structure
 
 ```text
-DataAnalytics-L1-Task3-Cleaning-Data/
+Airbnb-NYC-Data-Cleaning/
 ├── data/
 │   ├── raw/
 │   │   └── AB_NYC_2019.csv
