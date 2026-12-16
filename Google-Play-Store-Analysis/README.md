@@ -114,20 +114,14 @@ Google-Play-Store-Analysis/
    pip install -r requirements.txt
    ```
 
-4. Start Jupyter from the project root:
-
-   ```bash
-   jupyter notebook
-   ```
-
-5. Move into the `notebooks/` directory and launch Jupyter there so the notebook's `../data/` paths resolve correctly:
+4. Move into the `notebooks/` directory and launch Jupyter there so the notebook's `../data/` paths resolve correctly:
 
    ```bash
    cd notebooks
    jupyter notebook google_play_store_analysis.ipynb
    ```
 
-   Run the notebook cells in order. It reads the raw CSV files from `../data/raw/` and writes cleaned outputs to `../data/processed/`.
+5. Run the notebook cells in order. It reads the raw CSV files from `../data/raw/` and writes cleaned outputs to `../data/processed/`.
 
 ## Project Notebook
 
