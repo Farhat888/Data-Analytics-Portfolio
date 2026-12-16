@@ -115,7 +115,7 @@ Retail-Sales-EDA/
 2. Open a terminal and move into the project directory:
 
    ```bash
-   cd DataAnalytics-L1-Task1-Retail-Sales-EDA
+   cd Data-Analytics-Portfolio/Retail-Sales-EDA
    ```
 
 3. Install the required libraries if they are not already available:
