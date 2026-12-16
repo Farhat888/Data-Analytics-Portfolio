@@ -67,7 +67,7 @@ The original CSV files are stored in `data/raw/`. The cleaned outputs are saved 
 ## Repository Structure
 
 ```text
-DataAnalytics-L2-Task4-Google-Play-Store-Analysis/
+Google-Play-Store-Analysis/
 ├── data/
 │   ├── raw/
 │   │   ├── googleplaystore.csv
