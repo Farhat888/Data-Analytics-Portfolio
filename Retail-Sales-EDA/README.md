@@ -94,7 +94,7 @@ These recommendations are based on the patterns observed in this dataset; furthe
 ## 8. Project Structure
 
 ```text
-DataAnalytics-L1-Task1-Retail-Sales-EDA/
+Retail-Sales-EDA/
 ├── data/
 │   ├── raw/
 │   │   ├── customers.csv
