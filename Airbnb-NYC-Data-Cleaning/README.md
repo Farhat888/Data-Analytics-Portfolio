@@ -1,7 +1,5 @@
 # NYC Airbnb Data Cleaning
 
-A data cleaning project completed as part of the **Oasis Infobyte Data Analytics Internship (OIBSIP) — Data Analytics Level 1, Task 3**.
-
 The project focuses on inspecting and cleaning the **NYC Airbnb Open Data 2019** dataset using Python. The goal was to improve data quality while preserving valid observations and documenting the decisions made during the cleaning process.
 
 ## Project Overview
@@ -15,7 +13,7 @@ The project focuses on inspecting and cleaning the **NYC Airbnb Open Data 2019**
 ## Project Structure
 
 ```text
-DataAnalytics-L1-Task3-Cleaning-Data/
+Airbnb-NYC-Data-Cleaning/
 ├── data/
 │   ├── raw/
 │   │   └── AB_NYC_2019.csv
@@ -113,16 +111,27 @@ The exported CSV was loaded again with Pandas, and its verified shape was **48,8
 
 ## How to Run
 
-1. Clone this repository.
-2. Open the `DataAnalytics-L1-Task3-Cleaning-Data` folder.
-3. Install the required libraries:
+1. Clone this repository and move into the project directory:
+
+   ```bash
+   git clone https://github.com/Farhat888/Data-Analytics-Portfolio.git
+   cd Data-Analytics-Portfolio/Airbnb-NYC-Data-Cleaning
+   ```
+
+2. Install the required libraries:
 
    ```bash
    pip install pandas numpy matplotlib seaborn jupyter
    ```
 
-4. Launch Jupyter Notebook and open `notebooks/01_initial_data_quality_inspection.ipynb`.
-5. Run the notebook cells in order. The notebook reads the raw CSV from `data/raw/` and exports the cleaned dataset to `data/processed/`.
+3. Launch Jupyter from the `notebooks/` directory so the notebook's `../data/` paths resolve correctly:
+
+   ```bash
+   cd notebooks
+   jupyter notebook 01_initial_data_quality_inspection.ipynb
+   ```
+
+4. Run the notebook cells in order. The notebook reads the raw CSV from `data/raw/` and exports the cleaned dataset to `data/processed/`.
 
 ## Conclusion
 

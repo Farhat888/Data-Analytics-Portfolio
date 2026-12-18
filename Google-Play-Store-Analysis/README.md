@@ -67,7 +67,7 @@ The original CSV files are stored in `data/raw/`. The cleaned outputs are saved 
 ## Repository Structure
 
 ```text
-DataAnalytics-L2-Task4-Google-Play-Store-Analysis/
+Google-Play-Store-Analysis/
 ├── data/
 │   ├── raw/
 │   │   ├── googleplaystore.csv
@@ -86,8 +86,8 @@ DataAnalytics-L2-Task4-Google-Play-Store-Analysis/
 1. Clone the repository and open the project folder:
 
    ```bash
-   git clone https://github.com/Farhat888/OIBSIP.git
-   cd OIBSIP/DataAnalytics-L2-Task4-Google-Play-Store-Analysis
+   git clone https://github.com/Farhat888/Data-Analytics-Portfolio.git
+   cd Data-Analytics-Portfolio/Google-Play-Store-Analysis
    ```
 
 2. (Recommended) Create and activate a virtual environment.
@@ -114,13 +114,14 @@ DataAnalytics-L2-Task4-Google-Play-Store-Analysis/
    pip install -r requirements.txt
    ```
 
-4. Start Jupyter from the project root:
+4. Move into the `notebooks/` directory and launch Jupyter there so the notebook's `../data/` paths resolve correctly:
 
    ```bash
-   jupyter notebook
+   cd notebooks
+   jupyter notebook google_play_store_analysis.ipynb
    ```
 
-5. Open `notebooks/google_play_store_analysis.ipynb` and run the cells in order. The notebook reads the raw CSV files from `../data/raw/` relative to the notebook directory and writes cleaned outputs to `../data/processed/`.
+5. Run the notebook cells in order. It reads the raw CSV files from `../data/raw/` and writes cleaned outputs to `../data/processed/`.
 
 ## Project Notebook
 
